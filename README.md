@@ -1,6 +1,6 @@
 # Help Desk Runbooks
 
-PowerShell helpers for ten help desk and admin fixes. Each script goes with a step-by-step runbook on my site: **[Help Desk Runbooks](https://www.perplexity.ai/computer/a/caden-merrill-portfolio-48eMIG8lTeWjfzQWzKO7tw)**.
+PowerShell helpers for ten help desk and admin fixes. Each script goes with a step-by-step runbook on my site: **[Help Desk Runbooks](https://cadenmerrill.pplx.app/runbooks.html)**.
 
 | # | Runbook | Script | Runs on |
 |---|---------|--------|---------|
